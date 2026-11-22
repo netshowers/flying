@@ -33,7 +33,7 @@ payload:
   - DOMAIN-SUFFIX,litv.tv
 
   #>>四季
-  - DOMAIN-SUFFIX, 4gtv.tv
+  - DOMAIN-SUFFIX,4gtv.tv
   - DOMAIN,4gtvfreepc-cds.cdn.hinet.net
   - DOMAIN,4gtvfreepcvod-cds.cdn.hinet.net
   - DOMAIN,4gtvpc-cds.cdn.hinet.net
