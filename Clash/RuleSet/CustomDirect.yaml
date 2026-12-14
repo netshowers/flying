@@ -13,12 +13,12 @@ payload:
   - DOMAIN-SUFFIX,bhswh.com
   - DOMAIN,ghproxy.net
   - DOMAIN,cdn.jsdelivr.net
-  - DOMAIN-SUFFIX,dsir.uk
-  - DOMAIN-SUFFIX,desirehow.com
   - DOMAIN-SUFFIX,ttrr888.com
   - DOMAIN-SUFFIX,bhswh.com
-  - DOMAIN-SUFFIX,hashy.top
-  - DOMAIN-SUFFIX,hashop.top
+  ##- DOMAIN-SUFFIX,dsir.uk
+  ##- DOMAIN-SUFFIX,desirehow.com
+  ##- DOMAIN-SUFFIX,hashy.top
+  ##- DOMAIN-SUFFIX,hashop.top
   - DOMAIN-SUFFIX,shownet.top
   - DOMAIN-SUFFIX,shownet.cfd
   - DOMAIN-SUFFIX,oix_nodes.com
