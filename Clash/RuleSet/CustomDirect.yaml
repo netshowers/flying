@@ -16,6 +16,7 @@ payload:
   - DOMAIN-SUFFIX,ttrr888.com
   - DOMAIN-SUFFIX,bhswh.com
   - DOMAIN-SUFFIX,uhdnow.online
+  - DOMAIN,static01.flowaccess.org
   ##- DOMAIN-SUFFIX,dsir.uk
   ##- DOMAIN-SUFFIX,desirehow.com
   ##- DOMAIN-SUFFIX,hashy.top
