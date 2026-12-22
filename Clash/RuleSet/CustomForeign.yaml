@@ -15,3 +15,7 @@ payload:
   - DOMAIN,spottvod.akamaized.net
   - DOMAIN,spotttchus.akamaized.net
   - DOMAIN-SUFFIX,ednovas.org
+    # Jira
+  - DOMAIN-SUFFIX,trinitesolutions.com
+  # v2rayssr
+  - DOMAIN-SUFFIX,v2rayssr.com
