@@ -1,0 +1,11 @@
+payload:
+  - DOMAIN,dl.delivery.mp.microsoft.com
+  - DOMAIN,tlu.dl.delivery.mp.microsoft.com
+  - DOMAIN,epicgames-download1-1251447533.file.myqcloud.com
+  - DOMAIN,trts.baishancdnx.cn
+  - DOMAIN,uplaypc-s-ubisoft.cdn.ubionline.com.cn
+  - DOMAIN-SUFFIX,dl.steam.ksyna.com
+  - DOMAIN-SUFFIX,steampipe.steamcontent.tnkjmec.com
+  - DOMAIN-SUFFIX,pdl.wow.battlenet.com.cn
+  - DOMAIN-SUFFIX,gdtimg.com
+  - DOMAIN-SUFFIX,in.th
